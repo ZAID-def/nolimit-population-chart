@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/nolimit-population-chart/static/css/main.bdbed4c5.css",
+    "main.js": "/nolimit-population-chart/static/js/main.6df2b491.js",
+    "index.html": "/nolimit-population-chart/index.html",
+    "main.bdbed4c5.css.map": "/nolimit-population-chart/static/css/main.bdbed4c5.css.map",
+    "main.6df2b491.js.map": "/nolimit-population-chart/static/js/main.6df2b491.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bdbed4c5.css",
+    "static/js/main.6df2b491.js"
+  ]
+}
